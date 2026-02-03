@@ -1,26 +1,56 @@
 {
-  "high_scores": [],
-  "difficulty": 1,
+  "high_scores": [
+    {
+      "score": 2883,
+      "difficulty": "Normal",
+      "survival_time": 36,
+      "date": "2026-02-03 12:15"
+    },
+    {
+      "score": 2034,
+      "difficulty": "Insane",
+      "survival_time": 15,
+      "date": "2026-02-03 12:16"
+    },
+    {
+      "score": 232,
+      "difficulty": "Normal",
+      "survival_time": 3,
+      "date": "2026-02-03 12:14"
+    },
+    {
+      "score": 81,
+      "difficulty": "Normal",
+      "survival_time": 1,
+      "date": "2026-02-03 12:14"
+    }
+  ],
+  "difficulty": 3,
   "selected_car": 0,
   "unlocked_cars": [
-    0
+    0,
+    1,
+    2
   ],
-  "achievements": {},
-  "games_played": 0,
-  "total_playtime": 0,
+  "achievements": {
+    "first_game": true,
+    "score_1000": true
+  },
+  "games_played": 4,
+  "total_playtime": 3374,
   "best_streak": 0,
-  "last_daily_challenge": "2025-09-18",
+  "last_daily_challenge": "2026-02-03",
   "daily_challenge": {
     "type": "survival",
     "target": 3600,
     "description": "Survive for 1 minute",
     "completed": false
   },
-  "highest_difficulty_reached": 0,
+  "highest_difficulty_reached": 3,
   "best_scores_per_difficulty": [
     0,
+    2883,
     0,
-    0,
-    0
+    2034
   ]
 }
